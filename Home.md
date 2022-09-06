@@ -7,3 +7,5 @@ Hi everyone
 --- | --- | --- 
 
 [Bird](https://github.com/vishmali92/My-trial-repository/blob/main/bird.jpg)
+
+![A Bird](https://github.com/vishmali92/My-trial-repository/blob/main/bird.jpg)
