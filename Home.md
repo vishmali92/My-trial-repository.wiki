@@ -10,4 +10,5 @@ Hi everyone
 
 ![A Bird](https://github.com/vishmali92/My-trial-repository/blob/main/bird.jpg)
 
-[vishmalid@gmail.com](mailto: vishmalid@gmail.com)
+[vishmalid@gmail.com](mailto:vishmalid@gmail.com)
+
