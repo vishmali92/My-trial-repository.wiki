@@ -50,6 +50,8 @@
 * You can get the percentage value if you press the percentage mark with a specific number.
 * You can get a negative value if you press the +/- with a specific number.
 
+![Calculator](https://github.com/vishmali92/My-trial-repository/blob/main/calculator%20pic.jpg)
+
 
 
 
